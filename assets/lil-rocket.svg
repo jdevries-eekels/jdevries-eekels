@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title">
+  <title id="title">A little pixel rocket</title>
+  <path fill="#f3f0ff" d="M38 5c12 6 18 18 16 32L35 56 16 37C20 22 27 11 38 5Z"/>
+  <path fill="#79d8d1" d="M42 20a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z"/>
+  <path fill="#ff8d8d" d="m20 39-12 2-3 14 17-8m18 4-2 12 14 4 1-17"/>
+  <path fill="#ffcf70" d="M17 51 9 63l15-4 4-8m12 1 8 12 4-15-8-4"/>
+</svg>

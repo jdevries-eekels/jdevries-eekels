@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, welcome to my corner of the internet 🌌
 
-<!--
-**jdevries-eekels/jdevries-eekels** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![A tiny rocket exploring a colorful space scene](./assets/space-banner.svg)
 
-Here are some ideas to get you started:
+I’m **@jdevries-eekels**. This is my little launchpad for building useful things, following interesting ideas, and learning along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mission control
+
+| Dashboard | Current reading |
+| --- | --- |
+| 🚀 Main quest | Make something neat |
+| 🧭 Navigation | Wherever curiosity points |
+| ✨ Side quest | Leave things a little better than I found them |
+
+**Curiosity levels**
+
+`██████████` 100% — permanently loading the next idea…
+
+<details>
+  <summary>🕹️ Unlock a secret level</summary>
+  <br>
+  You found it! Your reward: permission to take the scenic route, ask one more question, and add one more tiny improvement.
+</details>
+
+---
+
+<p align="center">
+  <img src="./assets/lil-rocket.svg" alt="A little pixel rocket" width="72">
+  <br>
+  <em>Thanks for stopping by. Happy exploring!</em>
+</p>
